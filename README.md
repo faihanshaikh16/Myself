@@ -1,7 +1,7 @@
 ### Hi, I'm Faihan Shaikh 👋
 **E-Commerce Growth Strategist & AI Automation Builder**
 
-I bridge the gap between marketplace P&L performance and custom software automation. With **6+ years of experience** scaling **20+ brands** across Amazon, Flipkart, Myntra, Nykaa, and D2C Shopify stores, I build lightweight AI workflows and browser-based analytics tools that eliminate manual reporting and keep ad spend profitable (sub-10% ACoS).
+I bridge the gap between marketplace P&L performance and custom software automation. With **7 years of experience** scaling **25+ brands** across Amazon, Flipkart, Myntra, Nykaa, and D2C Shopify stores, I build lightweight AI workflows and browser-based analytics tools that eliminate manual reporting and keep ad spend profitable (sub-10% ACoS).
 
 - 🔭 **Currently building:** AI-powered marketplace ad auditing utilities and automated B2B outreach systems
 - 💼 **Brand & E-Commerce Manager:** HighSpark Silver | Founder at **YAE Digital Services**
